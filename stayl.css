@@ -1,0 +1,39 @@
+.main{
+    display: flex;
+   background-color: aqua;
+}
+.resim{
+    width: 100px;
+    height: 100vh;
+    border: 2px solid violet;
+    border-radius: 30px;
+    margin: 5px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex: 0.25;
+    cursor: pointer;
+    transition: flex 0.5s;
+}
+
+.resim:hover{
+    transform: scale(1.02);
+}
+.resim.active{
+    flex: 5;
+}
+#one{
+    background-image: url("pexels-maxed-raw-527582413-16466297.jpg");
+}
+#two{
+    background-image: url("pexels-mayklarson-39417740.jpg");
+}
+#three{
+    background-image: url("pexels-mutecevvil-19328649.jpg");
+}
+#four{
+    background-image: url("pexels-sami-aksu-48867324-13010460.jpg");
+}
+#five{
+    background-image: url("pexels-tkirkgoz-37823453.jpg");
+}
